@@ -19,25 +19,6 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 ---
 
-# 💼 Experience
-
-## 📌 Data Analyst Intern — Ai Variant *(Remote)*
-**May 2026 – Present**
-
-- Collaborated with stakeholders, product managers, and business teams to understand business requirements.
-- Worked on **Financial Risk & Transactional Behavior** (total loan applications, funded amounts, delinquent loans) and **Retail Sales & Supply Chain Optimization** (total revenue, profit margin %, product performance).
-- Delivered **weekly projects and presentations** using SQL, Excel, Power BI, Python, and Tableau.
-
-## 📌 Customer Support – Data — TaskUs *(Navi Mumbai)*
-**Jul 2025 – Apr 2026**
-
-- Analyzed customer issues and provided accurate resolutions over email.
-- Maintained production ticket data used by internal teams, SMEs, and managers in Google Sheets.
-- Trained new associates using performance insights as an **acting SME**.
-- Audited **250+ customer support tickets** for compliance and accuracy and supported process improvement through quality analysis.
-
----
-
 # 🛠️ Technical Skills & Tools
 
 ## 📈 Data Visualization & BI
@@ -96,7 +77,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 ## 2️⃣ Anti Money Laundering Transactions Analysis
 
-🔗 [View Dashboard]([#](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/AMLTableau/Dashboard1)) &nbsp;|&nbsp; **Tools:** `Python` `SQL` `Tableau`
+🔗 [View Dashboard](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/AMLTableau/Dashboard1) &nbsp;|&nbsp; **Tools:** `Python` `SQL` `Tableau`
 
 - **Overview:** Built a dashboard analyzing **5.08M transactions (30.41T)** to isolate **5,177 laundering cases (0.10%)** worth **187.07B**.
 - **Insights:**
@@ -117,6 +98,25 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 - **Overview:** Designed and developed a comprehensive churn dashboard for **China Telecom** using demographic, billing, and subscription metrics across **7,043 customers**.
 - **Impact:** Identified **1,869 customers at risk**, visualizing key KPIs like a **26.54% churn rate** and tenure distributions to drive actionable retention strategies.
+
+---
+
+# 💼 Experience
+
+## 📌 Data Analyst Intern — Ai Variant *(Remote)*
+**May 2026 – Present**
+
+- Collaborated with stakeholders, product managers, and business teams to understand business requirements.
+- Worked on **Financial Risk & Transactional Behavior** (total loan applications, funded amounts, delinquent loans) and **Retail Sales & Supply Chain Optimization** (total revenue, profit margin %, product performance).
+- Delivered **weekly projects and presentations** using SQL, Excel, Power BI, Python, and Tableau.
+
+## 📌 Customer Support – Data — TaskUs *(Navi Mumbai)*
+**Jul 2025 – Apr 2026**
+
+- Analyzed customer issues and provided accurate resolutions over email.
+- Maintained production ticket data used by internal teams, SMEs, and managers in Google Sheets.
+- Trained new associates using performance insights as an **acting SME**.
+- Audited **250+ customer support tickets** for compliance and accuracy and supported process improvement through quality analysis.
 
 ---
 
