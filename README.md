@@ -93,7 +93,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Insights:** Flagged key operational anomalies: a **97.5% December volume drop**, a low **0.02% account activity** rate, and an even **33.3% split** across payment channels.
 
 <p align="center">
-  <img src="AML Project.png" alt="AMLproject" width="80%">
+  <img src="Debit&CreditProject.png" alt="DebitCredit" width="80%">
 </p>
 
 ## 4️⃣ Customer Churn Analysis
