@@ -70,9 +70,9 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Impact:** Built a Power BI dashboard tracking **$12M+ in loans** and **₹163M+ in revenue**, giving stakeholders clear insight into the overall portfolio.
 
 <p align="center">
-  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="32%">
-  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="32%">
-  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="32%">
+  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="42%">
+  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="42%">
+  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="42%">
 </p>
 
 ## 2️⃣ Anti Money Laundering Transactions Analysis
@@ -85,6 +85,10 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
   - Pinpointed the primary channels: **86% (4,483 cases) via ACH** and **63% in USD/EUR**, to guide audit holds and transfer caps.
 - **Impact:** Delivered actionable recommendations to address the issue.
 
+<p align="center">
+  <img src="AML Project.png" alt="AMLproject" width="70%">
+</p>
+
 ## 3️⃣ Credit & Debit Transaction Analysis
 
 🔗 [View Dashboard](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/DebitCreditBrandNew_twbx_updated1_1/Dashboard2) &nbsp;|&nbsp; **Tools:** `Power Query` `Power BI`
@@ -93,7 +97,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Insights:** Flagged key operational anomalies: a **97.5% December volume drop**, a low **0.02% account activity** rate, and an even **33.3% split** across payment channels.
 
 <p align="center">
-  <img src="Debit&CreditProject.png" alt="DebitCredit" width="80%">
+  <img src="Debit&CreditProject.png" alt="DebitCredit" width="70%">
 </p>
 
 ## 4️⃣ Customer Churn Analysis
@@ -104,7 +108,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Impact:** Identified **1,869 customers at risk**, visualizing key KPIs like a **26.54% churn rate** and tenure distributions to drive actionable retention strategies.
 
 <p align="center">
-  <img src="CustomerChurnAnalysisDashboard.jpg" alt="CustomerChurnAnalysisDashboard" width="80%">
+  <img src="CustomerChurnAnalysisDashboard.jpg" alt="CustomerChurnAnalysisDashboard" width="70%">
 </p>
 
 ---
