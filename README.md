@@ -70,9 +70,9 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Impact:** Built a Power BI dashboard tracking **$12M+ in loans** and **₹163M+ in revenue**, giving stakeholders clear insight into the overall portfolio.
 
 <p align="center">
-  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="42%">
-  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="42%">
-  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="42%">
+  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="33%">
+  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="33%">
+  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="33%">
 </p>
 
 ## 2️⃣ Anti Money Laundering Transactions Analysis
