@@ -15,7 +15,7 @@ Results-driven **Data Analyst** with **1+ years of total experience** (**9 month
 
 I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-on experience in **financial risk, anti-money laundering analysis, retail optimization, and customer analytics**.
 
-🏅 **NASSCOM Certified Data Analyst**
+🏅 **ExcelR & NASSCOM Certified Data Analyst**
 
 ---
 
