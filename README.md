@@ -83,20 +83,20 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 ## 1️⃣ Bank Risk & Loan Portfolio Analysis
 
-🔗 [View Project](#) &nbsp;|&nbsp; **Tools:** `Python` `Power BI`
+🔗 [View Project](YesBank_Loan_Portfolio_DB.pdf) &nbsp;|&nbsp; **Tools:** `Python` `Power BI`
 
 - **Overview:** Cleaned and normalized **100,000+ lending records** in Python to ensure portfolio data integrity.
 - **Impact:** Built a Power BI dashboard tracking **$12M+ in loans** and **₹163M+ in revenue**, giving stakeholders clear insight into the overall portfolio.
 
 <p align="center">
-  <img src="images/Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="32%">
-  <img src="images/Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="32%">
-  <img src="images/Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="32%">
+  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="32%">
+  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="32%">
+  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="32%">
 </p>
 
 ## 2️⃣ Anti Money Laundering Transactions Analysis
 
-🔗 [View Dashboard](#) &nbsp;|&nbsp; **Tools:** `Python` `SQL` `Tableau`
+🔗 [View Dashboard]([#](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/AMLTableau/Dashboard1)) &nbsp;|&nbsp; **Tools:** `Python` `SQL` `Tableau`
 
 - **Overview:** Built a dashboard analyzing **5.08M transactions (30.41T)** to isolate **5,177 laundering cases (0.10%)** worth **187.07B**.
 - **Insights:**
@@ -106,14 +106,14 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 ## 3️⃣ Credit & Debit Transaction Analysis
 
-🔗 [View Dashboard](#) &nbsp;|&nbsp; **Tools:** `Power Query` `Power BI`
+🔗 [View Dashboard](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/DebitCreditBrandNew_twbx_updated1_1/Dashboard2) &nbsp;|&nbsp; **Tools:** `Power Query` `Power BI`
 
 - **Overview:** Built a banking dashboard tracking **₹254.89M in total debit/credit volume (1.00 ratio)** across **6 banks and 6 branches**.
 - **Insights:** Flagged key operational anomalies: a **97.5% December volume drop**, a low **0.02% account activity** rate, and an even **33.3% split** across payment channels.
 
 ## 4️⃣ Customer Churn Analysis
 
-🔗 [View Project](#) &nbsp;|&nbsp; **Tools:** `Power BI` `Data Visualization`
+🔗 [View Project](CustomerChurnAnalysisDashboard.jpg) &nbsp;|&nbsp; **Tools:** `Power BI` `Data Visualization`
 
 - **Overview:** Designed and developed a comprehensive churn dashboard for **China Telecom** using demographic, billing, and subscription metrics across **7,043 customers**.
 - **Impact:** Identified **1,869 customers at risk**, visualizing key KPIs like a **26.54% churn rate** and tenure distributions to drive actionable retention strategies.
@@ -128,8 +128,8 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 # 📜 Certifications
 
-- 🏅 **NASSCOM** Certified Data Analyst
-- 🏅 **ExcelR** Certified Data Analyst
+- 🏅 **NASSCOM** Certified Data Analyst — [View Certificate](Ashvajeet%20Nasscom%20Certificate.pdf)
+- 🏅 **ExcelR** Certified Data Analyst — [View Certificate](Ashvajeet_ExcelR_Certificate.pdf)
 - 🎓 **IIT Jammu** Certified Data Analyst *(Expected Completion: Dec 2026)*
 
 ---
