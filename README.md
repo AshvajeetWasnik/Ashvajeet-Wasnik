@@ -85,6 +85,10 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
   - Pinpointed the primary channels: **86% (4,483 cases) via ACH** and **63% in USD/EUR**, to guide audit holds and transfer caps.
 - **Impact:** Delivered actionable recommendations to address the issue.
 
+<p align="center">
+  <img src="AML Project.png" alt="AMLproject" width="80%">
+</p>
+
 ## 3️⃣ Credit & Debit Transaction Analysis
 
 🔗 [View Dashboard](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/DebitCreditBrandNew_twbx_updated1_1/Dashboard2) &nbsp;|&nbsp; **Tools:** `Power Query` `Power BI`
