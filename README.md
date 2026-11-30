@@ -99,6 +99,10 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Overview:** Designed and developed a comprehensive churn dashboard for **China Telecom** using demographic, billing, and subscription metrics across **7,043 customers**.
 - **Impact:** Identified **1,869 customers at risk**, visualizing key KPIs like a **26.54% churn rate** and tenure distributions to drive actionable retention strategies.
 
+<p align="center">
+  <img src="CustomerChurnAnalysisDashboard.jpg" alt="CustomerChurnAnalysisDashboard" width="80%">
+</p>
+
 ---
 
 # 💼 Experience
