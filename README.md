@@ -62,7 +62,24 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 # 🚀 Featured Projects
 
-## 1️⃣ Bank Risk & Loan Portfolio Analysis
+## 1️⃣ IRS State Income & Tax Share Analysis
+
+🔗 [View Workflow](https://github.com/AshvajeetWasnik/Ashvajeet-Wasnik/blob/main/TaxProjectKNIME.pdf) | **Tools:** `KNIME`
+
+- **Overview:** Built a KNIME workflow on IRS 2023 data to compare income and federal tax concentration across US states, filtering out the national row so only state-level data remains.
+- **Insights:**
+  - Created **12 KPI columns** covering top 1%, 5% and 10% AGI share, tax share, tax-vs-AGI gap (in pp) and income mix (wages, dividends, net capital gains).
+  - Visualized the results in **3 Top-10 ranking charts**.
+  - Found **Wyoming** leads with a **31.94%** top 1% AGI share and a **22.25 pp** tax-vs-AGI gap, with **5 states** ranking in the Top 10 on both measures.
+- **Impact:** Turned the raw IRS file into a clear state-by-state comparison of who earns and who pays federal tax.
+
+  <p align="center">
+  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="33%">
+  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="33%">
+  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="33%">
+</p>
+
+## 2️⃣ Bank Risk & Loan Portfolio Analysis
 
 🔗 [View Project](YesBank_Loan_Portfolio_DB.pdf) &nbsp;|&nbsp; **Tools:** `Python` `Power BI`
 
@@ -75,7 +92,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
   <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="33%">
 </p>
 
-## 2️⃣ Anti Money Laundering Transactions Analysis
+## 3️⃣ Anti Money Laundering Transactions Analysis
 
 🔗 [View Dashboard](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/AMLTableau/Dashboard1) &nbsp;|&nbsp; **Tools:** `Python` `SQL` `Tableau`
 
@@ -89,7 +106,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
   <img src="AML Project.png" alt="AMLproject" width="70%">
 </p>
 
-## 3️⃣ Credit & Debit Transaction Analysis
+## 4️⃣ Credit & Debit Transaction Analysis
 
 🔗 [View Dashboard](https://public.tableau.com/app/profile/ashvajeet.wasnik/viz/DebitCreditBrandNew_twbx_updated1_1/Dashboard2) &nbsp;|&nbsp; **Tools:** `Power Query` `Power BI`
 
@@ -100,7 +117,7 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
   <img src="Debit&CreditProject.png" alt="DebitCredit" width="70%">
 </p>
 
-## 4️⃣ Customer Churn Analysis
+## 5️⃣ Customer Churn Analysis
 
 🔗 [View Project](CustomerChurnAnalysisDashboard.jpg) &nbsp;|&nbsp; **Tools:** `Power BI` `Data Visualization`
 
