@@ -83,8 +83,14 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 
 🔗 [View Project](YesBank_Loan_Portfolio_DB.pdf) &nbsp;|&nbsp; **Tools:** `Python` `Power BI`
 
-- **Overview:** Cleaned and normalized **100,000+ lending records** in Python to ensure portfolio data integrity.
-- **Impact:** Built a Power BI dashboard tracking **$12M+ in loans** and **₹163M+ in revenue**, giving stakeholders clear insight into the overall portfolio.
+- **Overview:** Built a 3-page Power BI dashboard (Demographics, Risk Analysis, Loan Portfolio) covering **65.5K clients** and **₹163.20M** in total revenue, with state, city and branch filters.
+- **Insights:**
+  - Found **Home Loans** lead with **24.4K loans** and **45.09%** of the **₹140.70M** gross profit, followed by Services at **24.98%**.
+  - Showed **99%** of revenue comes from interest (**₹161.89M**), with fees adding only **₹1.30M**.
+  - Tracked loan health: **55.47%** active and **24.19%** fully paid, with about **1K defaulted** and **7K delinquent** clients.
+  - Spotted the **FY2019** peak of **37,885 loans**, which also had the most delinquent loans (**4,090**).
+  - Flagged data gaps: **39.40%** of loans have no verification status and **39.4%** have no grade.
+- **Impact:** Gave one view of who the clients are, how risky the loan book is, and which products and branches earn the most.
 
 <p align="center">
   <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="33%">
