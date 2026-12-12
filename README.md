@@ -74,9 +74,10 @@ I work with **SQL, Python, Power BI, Tableau, and Advanced Excel**, with hands-o
 - **Impact:** Turned the raw IRS file into a clear state-by-state comparison of who earns and who pays federal tax.
 
   <p align="center">
-  <img src="Bank_Loan_Portfolio_1.jpg" alt="Loan Dashboard 1" width="33%">
-  <img src="Bank_Loan_Portfolio_2.jpg" alt="Loan Dashboard 2" width="33%">
-  <img src="Bank_Loan_Portfolio_3.jpg" alt="Loan Dashboard 3" width="33%">
+  <img src="Tax1.png" alt="Tax Project 1" width="33%">
+  <img src="Tax2.png" alt="Tax Project 2" width="33%">
+  <img src="Tax3.png" alt="Tax Project 3" width="33%">
+  <img src="Tax4.png" alt="Tax Project 4" width="33%">
 </p>
 
 ## 2️⃣ Bank Risk & Loan Portfolio Analysis
